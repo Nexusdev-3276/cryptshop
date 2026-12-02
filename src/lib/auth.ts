@@ -7,20 +7,30 @@ export const ADMIN_COOKIE = "cs_admin";
 export const SESSION_TTL = 60 * 60 * 24 * 30; // 30 days
 export const ADMIN_TTL = 60 * 60 * 8; // 8 hours
 
-const ADMIN_SIGNING_SECRET = process.env.ADMIN_SECRET || "dev-admin-secret-change-me";
+const DEV_EPHEMERAL_SECRET = crypto.randomBytes(32).toString("hex");
+
+function getAdminSigningSecret(): string | null {
+  const secret = process.env.ADMIN_SECRET?.trim();
+  if (secret) return secret;
+  return process.env.NODE_ENV === "production" ? null : DEV_EPHEMERAL_SECRET;
+}
 
 function signAdminSession(expiresAt: number) {
+  const secret = getAdminSigningSecret();
+  if (!secret) throw new Error("ADMIN_SECRET non configuré.");
   const payload = `admin:${expiresAt}`;
-  const sig = crypto.createHmac("sha256", ADMIN_SIGNING_SECRET).update(payload).digest("hex");
+  const sig = crypto.createHmac("sha256", secret).update(payload).digest("hex");
   return `${expiresAt}.${sig}`;
 }
 
 function verifyAdminSession(value: string): boolean {
+  const secret = getAdminSigningSecret();
+  if (!secret) return false;
   const [expStr, sig] = value.split(".");
   const expiresAt = Number(expStr);
   if (!expiresAt || !sig) return false;
   if (Date.now() > expiresAt) return false;
-  const expected = crypto.createHmac("sha256", ADMIN_SIGNING_SECRET).update(`admin:${expiresAt}`).digest("hex");
+  const expected = crypto.createHmac("sha256", secret).update(`admin:${expiresAt}`).digest("hex");
   return timingSafeEqual(sig, expected);
 }
 

@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import { cookies } from "next/headers";
-import { listPush, listRange } from "@/lib/store";
+import { kvGet, listPush, listRange } from "@/lib/store";
 import { getSessionAccountHash, isAdminSession } from "@/lib/auth";
 
 type ChatMessage = {
@@ -19,6 +18,12 @@ export async function GET(request: Request) {
   const accountHash = await getSessionAccountHash();
   const admin = await isAdminSession();
   if (!accountHash && !admin) return NextResponse.json({ error: "Non autorisé." }, { status: 401 });
+  if (!admin) {
+    const ownerHash = await kvGet<string>(`orderAccount:${orderId}`);
+    if (!ownerHash || ownerHash !== accountHash) {
+      return NextResponse.json({ error: "Accès refusé." }, { status: 403 });
+    }
+  }
 
   const messages = await listRange<ChatMessage>(`chat:${orderId}`, 0, -1);
   return NextResponse.json({ messages });
@@ -39,6 +44,12 @@ export async function POST(request: Request) {
   const accountHash = await getSessionAccountHash();
   const admin = await isAdminSession();
   if (!accountHash && !admin) return NextResponse.json({ error: "Non autorisé." }, { status: 401 });
+  if (!admin) {
+    const ownerHash = await kvGet<string>(`orderAccount:${orderId}`);
+    if (!ownerHash || ownerHash !== accountHash) {
+      return NextResponse.json({ error: "Accès refusé." }, { status: 403 });
+    }
+  }
 
   const message: ChatMessage = {
     id: crypto.randomUUID(),

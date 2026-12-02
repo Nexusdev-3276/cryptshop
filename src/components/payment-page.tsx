@@ -28,6 +28,7 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
   const [copied, setCopied] = useState<string | null>(null);
   const [timeLeft, setTimeLeft] = useState(0);
   const [status, setStatus] = useState<"pending" | "paid" | "expired">("pending");
+  const [checking, setChecking] = useState(false);
 
   async function load() {
     try {
@@ -113,6 +114,7 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
   }
 
   async function refreshStatus() {
+    setChecking(true);
     try {
       const res = await fetch(`/api/orders/${orderId}`);
       if (res.ok) {
@@ -121,8 +123,23 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
       }
     } catch {
       // ignore
+    } finally {
+      setChecking(false);
     }
   }
+
+  useEffect(() => {
+    if (status !== "pending") return;
+    const timer = setInterval(() => {
+      fetch(`/api/orders/${orderId}`)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (data?.order) setOrder(data.order);
+        })
+        .catch(() => undefined);
+    }, 15000);
+    return () => clearInterval(timer);
+  }, [orderId, status]);
 
   if (!loaded) return <p className="muted">Chargement…</p>;
 
@@ -140,10 +157,13 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
 
   const orderCountry = COUNTRIES[order.country as CountryCode];
   const network = NETWORKS[order.payment.currency];
+  const decimals = order.payment.currency === "BTC" ? 8 : 6;
+  const rawAmountStr = order.payment.amount.toFixed(decimals);
   const amountStr = new Intl.NumberFormat("fr-FR", {
-    minimumFractionDigits: order.payment.currency === "BTC" ? 8 : 6,
-    maximumFractionDigits: order.payment.currency === "BTC" ? 8 : 6,
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
   }).format(order.payment.amount);
+  const hasSteamCard = order.items.some((item) => item.slug.startsWith("steam-card"));
 
   const isPending = status === "pending";
   const isPaid = status === "paid";
@@ -213,11 +233,11 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
 
               <div className="copy-field" style={{ marginBottom: 16 }}>
                 <span>Montant exact à envoyer</span>
-                <code>{amountStr} {order.payment.currency}</code>
+                <code>{rawAmountStr} {order.payment.currency}</code>
                 <button
                   type="button"
                   className="copy-button"
-                  onClick={() => copy(amountStr, "amount")}
+                  onClick={() => copy(rawAmountStr, "amount")}
                   style={{ marginTop: 8 }}
                 >
                   {copied === "amount" ? "✅ Copié" : "📋 Copier le montant"}
@@ -234,6 +254,15 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
                   <p style={{ marginTop: 8, fontSize: 12, color: "var(--muted)" }}>
                     Scannez avec votre portefeuille {network}
                   </p>
+                  {payment.uri ? (
+                    <a
+                      href={payment.uri}
+                      className="btn btn-outline"
+                      style={{ marginTop: 10, display: "inline-flex" }}
+                    >
+                      Ouvrir dans le portefeuille
+                    </a>
+                  ) : null}
                 </div>
               )}
 
@@ -250,18 +279,26 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
                   type="button"
                   className="btn btn-outline"
                   onClick={refreshStatus}
+                  disabled={checking}
                   style={{ width: "100%", marginBottom: 12 }}
                 >
-                  🔄 Vérifier le paiement
+                  {checking ? "Vérification…" : "🔄 Vérifier le paiement (actualisation auto 15 s)"}
                 </button>
               )}
 
               {isPaid && (
                 <div style={{ background: "#e8f5e9", border: "1px solid #4caf50", borderRadius: 8, padding: 16 }}>
                   <p style={{ margin: 0, fontSize: 13, color: "#2e7d32" }}>
-                    <strong>✅ Paiement confirmé !</strong> Votre commande est en cours de préparation. Le code Steam vous
-                    sera transmis via le chat ci-dessous.
+                    <strong>✅ Paiement confirmé !</strong>{" "}
+                    {hasSteamCard
+                      ? "Votre commande est confirmée. Le code Steam vous sera transmis via le chat ci-dessous."
+                      : "Votre commande est confirmée et en cours de préparation. Vous pouvez échanger avec le vendeur ci-dessous."}
                   </p>
+                  {payment.txHash ? (
+                    <p style={{ margin: "8px 0 0", fontSize: 12, color: "#2e7d32", wordBreak: "break-all" }}>
+                      Référence transaction : <code>{payment.txHash}</code>
+                    </p>
+                  ) : null}
                 </div>
               )}
 
@@ -270,6 +307,9 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
                   <p style={{ margin: 0, fontSize: 13, color: "#c62828" }}>
                     <strong>❌ Temps écoulé.</strong> Cette facture a expiré. Créez une nouvelle commande pour réessayer.
                   </p>
+                  <a href="/boutique" className="btn btn-primary" style={{ marginTop: 12, display: "inline-flex" }}>
+                    Retour à la boutique
+                  </a>
                 </div>
               )}
             </>
@@ -344,7 +384,9 @@ export function PaymentPageClient({ orderId }: { orderId: string }) {
             <div style={{ marginTop: 24, paddingTop: 16, borderTop: "1px solid var(--line)" }}>
               <h3>💬 Chat avec le vendeur</h3>
               <p style={{ fontSize: 13, color: "var(--muted)", marginBottom: 12 }}>
-                Le paiement est confirmé. Utilisez ce chat pour recevoir votre code Steam.
+                {hasSteamCard
+                  ? "Le paiement est confirmé. Utilisez ce chat pour recevoir votre code Steam."
+                  : "Le paiement est confirmé. Utilisez ce chat pour toute question sur votre commande."}
               </p>
               <iframe
                 src={`/chat-embed?orderId=${order.id}`}

@@ -8,6 +8,17 @@ import { ProductCard } from "./product-card";
 
 type Sort = "default" | "asc" | "desc";
 
+function normalize(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
+const CATEGORY_LABELS = Object.fromEntries(
+  CATEGORIES.map((c) => [c.id, normalize(c.label)]),
+) as Record<string, string>;
+
 export function Catalog({
   products,
   initialCategory = "all",
@@ -34,6 +45,9 @@ export function Catalog({
 
   useEffect(() => {
     setQuery(initialQuery);
+    if (initialQuery) {
+      setBrand(null);
+    }
   }, [initialQuery]);
 
   useEffect(() => {
@@ -53,16 +67,16 @@ export function Catalog({
   }, [products, category]);
 
   const visible = useMemo(() => {
-    const needle = query.trim().toLowerCase();
+    const tokens = normalize(query.trim()).split(/\s+/).filter(Boolean);
     const filtered = products.filter((product) => {
       const matchCategory = category === "all" || product.category === category;
       const matchBrand = !brand || product.brand === brand;
-      const matchQuery =
-        !needle ||
-        `${product.name} ${product.brand} ${product.platform} ${product.tagline}`
-          .toLowerCase()
-          .includes(needle);
-      return matchCategory && matchBrand && matchQuery;
+      if (!matchCategory || !matchBrand) return false;
+      if (tokens.length === 0) return true;
+      const haystack = normalize(
+        `${product.name} ${product.brand} ${product.platform} ${product.tagline} ${product.description} ${CATEGORY_LABELS[product.category] ?? ""}`,
+      );
+      return tokens.every((token) => haystack.includes(token));
     });
 
     if (sort === "asc") return [...filtered].sort((a, b) => a.price - b.price);
