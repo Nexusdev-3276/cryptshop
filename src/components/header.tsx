@@ -5,15 +5,13 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { COUNTRY_LIST } from "@/lib/currency";
 import { NAV } from "@/lib/config";
+import { CATEGORIES } from "@/lib/products";
 import type { CountryCode } from "@/lib/types";
 import { useShop } from "./shop-provider";
 
-const SEARCH_CATEGORIES = [
-  { id: "all", label: "Toutes les catégories" },
-  { id: "manettes", label: "Manettes" },
-  { id: "pc", label: "PC assemblés" },
-  { id: "scooters", label: "Trottinettes" },
-];
+const SEARCH_CATEGORIES = CATEGORIES.map((cat) =>
+  cat.id === "all" ? { id: "all", label: "Toutes les catégories" } : cat,
+);
 
 export function Header() {
   const pathname = usePathname();
@@ -152,7 +150,7 @@ export function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className={pathname === item.href.split("?")[0] ? "nav-link active" : "nav-link"}
+              className={pathname === item.href ? "nav-link active" : "nav-link"}
             >
               {item.label}
             </Link>
@@ -165,11 +163,14 @@ export function Header() {
         <div className="mobile-menu open">
           <nav aria-label="Navigation mobile">
             <Link href="/boutique">Boutique</Link>
-            <Link href="/boutique?categorie=manettes">Manettes</Link>
-            <Link href="/boutique?categorie=pc">PC assemblés</Link>
-            <Link href="/boutique?categorie=scooters">Trottinettes</Link>
+            {CATEGORIES.filter((cat) => cat.id !== "all").map((cat) => (
+              <Link key={cat.id} href={`/boutique?categorie=${cat.id}`}>
+                {cat.label}
+              </Link>
+            ))}
             <Link href="/livraison">Livraison</Link>
             <Link href="/paiement">Paiement crypto</Link>
+            <Link href="/compte">Compte</Link>
             <Link href="/contact">Contact</Link>
           </nav>
           <div className="mobile-countries" role="group" aria-label="Pays de livraison">

@@ -1,4 +1,15 @@
-export type Category = "manettes" | "pc" | "scooters" | "cartes";
+export type Category =
+  | "souris"
+  | "claviers"
+  | "audio"
+  | "streaming"
+  | "manettes"
+  | "ecrans"
+  | "composants"
+  | "pc"
+  | "accessoires"
+  | "scooters"
+  | "cartes";
 
 export type Product = {
   slug: string;

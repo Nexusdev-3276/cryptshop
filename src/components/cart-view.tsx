@@ -30,7 +30,7 @@ export function CartView() {
     return (
       <div className="empty-state">
         <h2>Votre panier est vide.</h2>
-        <p>Manettes, PC assemblés et trottinettes : tout le catalogue est disponible.</p>
+        <p>Périphériques esports, audio, écrans, composants et PC assemblés : tout le catalogue est disponible.</p>
         <Link href="/boutique" className="btn btn-primary">
           Voir la boutique
         </Link>

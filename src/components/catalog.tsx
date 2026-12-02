@@ -8,8 +8,6 @@ import { ProductCard } from "./product-card";
 
 type Sort = "default" | "asc" | "desc";
 
-const BRANDS = ["Sony", "SCUF", "GameSir", "KuKirin", "Cryptshop"];
-
 export function Catalog({
   products,
   initialCategory = "all",
@@ -26,6 +24,14 @@ export function Catalog({
   const [query, setQuery] = useState(initialQuery);
   const [sort, setSort] = useState<Sort>("default");
 
+  const brands = useMemo(
+    () =>
+      Array.from(new Set(products.map((product) => product.brand))).sort((a, b) =>
+        a.localeCompare(b, "fr"),
+      ),
+    [products],
+  );
+
   useEffect(() => {
     setQuery(initialQuery);
   }, [initialQuery]);
@@ -33,6 +39,7 @@ export function Catalog({
   useEffect(() => {
     if (CATEGORIES.some((item) => item.id === initialCategory)) {
       setCategory(initialCategory);
+      setBrand(null);
     }
   }, [initialCategory]);
 
@@ -74,7 +81,10 @@ export function Catalog({
                 <button
                   type="button"
                   className={category === item.id ? "active" : ""}
-                  onClick={() => setCategory(item.id)}
+                  onClick={() => {
+                    setCategory(item.id);
+                    setBrand(null);
+                  }}
                 >
                   {item.label}
                 </button>
@@ -95,7 +105,7 @@ export function Catalog({
                 Toutes
               </button>
             </li>
-            {BRANDS.filter((item) => counts[item]).map((item) => (
+            {brands.filter((item) => counts[item]).map((item) => (
               <li key={item}>
                 <button
                   type="button"

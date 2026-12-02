@@ -5,11 +5,21 @@ import { ProductCard } from "@/components/product-card";
 import { ProductMedia } from "@/components/product-media";
 import { getFeatured, getProduct, products } from "@/lib/products";
 
-const manettes = products.filter((product) => product.category === "manettes").slice(0, 4);
+const sourisClaviers = [
+  ...products.filter((product) => product.category === "souris").slice(0, 2),
+  ...products.filter((product) => product.category === "claviers").slice(0, 2),
+];
+const audioStreaming = [
+  ...products.filter((product) => product.category === "audio").slice(0, 2),
+  ...products.filter((product) => product.category === "streaming").slice(0, 2),
+];
+const ecransComposants = [
+  ...products.filter((product) => product.category === "ecrans").slice(0, 2),
+  ...products.filter((product) => product.category === "composants").slice(0, 2),
+];
 const pcs = products.filter((product) => product.category === "pc");
-const scooter = products.find((product) => product.category === "scooters");
 const vega = getProduct("pc-vega") ?? pcs[0];
-const featured = products.filter((product) => product.category !== "pc");
+const featured = getFeatured();
 
 export default function HomePage() {
   return (
@@ -24,9 +34,9 @@ export default function HomePage() {
               payé en crypto.
             </h1>
             <p>
-              Manettes PS5 et Xbox, PC montés à la main, trottinettes électriques. Du matériel neuf,
-              expédié depuis la Belgique vers la France, la Suisse et le Canada. Paiement en Bitcoin,
-              Ethereum ou Solana.
+              Souris et claviers esports, casques, micros de streaming, écrans OLED, composants PC,
+              manettes et PC assemblés. Du matériel neuf en stock, expédié depuis la Belgique vers
+              la France, la Suisse et le Canada. Paiement en Bitcoin, Ethereum ou Solana.
             </p>
             <div className="hero-actions">
               <Link href="/boutique" className="btn btn-primary btn-lg">
@@ -72,49 +82,46 @@ export default function HomePage() {
 
       <div className="container home-cards">
         <section className="home-card">
-          <h2>Manettes</h2>
+          <h2>Souris &amp; claviers</h2>
           <div className="mini-grid">
-            {manettes.map((product) => (
+            {sourisClaviers.map((product) => (
               <Link key={product.slug} href={`/produit/${product.slug}`} className="mini-tile">
                 <ProductMedia src={product.image} name={product.name} brand={product.brand} />
                 <span>{product.name}</span>
               </Link>
             ))}
           </div>
-          <Link href="/boutique?categorie=manettes" className="home-card-link">
+          <Link href="/boutique?categorie=souris" className="home-card-link">
             Voir plus
           </Link>
         </section>
 
         <section className="home-card">
-          <h2>PC assemblés</h2>
+          <h2>Audio &amp; streaming</h2>
           <div className="mini-grid">
-            {pcs.map((product) => (
+            {audioStreaming.map((product) => (
               <Link key={product.slug} href={`/produit/${product.slug}`} className="mini-tile">
                 <ProductMedia src={product.image} name={product.name} brand={product.brand} />
                 <span>{product.name}</span>
               </Link>
             ))}
           </div>
-          <Link href="/boutique?categorie=pc" className="home-card-link">
+          <Link href="/boutique?categorie=audio" className="home-card-link">
             Voir plus
           </Link>
         </section>
 
         <section className="home-card">
-          <h2>Mobilité</h2>
+          <h2>Écrans &amp; composants</h2>
           <div className="mini-grid">
-            {scooter ? (
-              <Link href={`/produit/${scooter.slug}`} className="mini-tile">
-                <ProductMedia src={scooter.image} name={scooter.name} brand={scooter.brand} />
-                <span>{scooter.name}</span>
+            {ecransComposants.map((product) => (
+              <Link key={product.slug} href={`/produit/${product.slug}`} className="mini-tile">
+                <ProductMedia src={product.image} name={product.name} brand={product.brand} />
+                <span>{product.name}</span>
               </Link>
-            ) : null}
+            ))}
           </div>
-          <p className="product-tagline" style={{ marginTop: 10 }}>
-            Trottinette électrique 1 000 W, jusqu&apos;à 80 km d&apos;autonomie.
-          </p>
-          <Link href="/boutique?categorie=scooters" className="home-card-link">
+          <Link href="/boutique?categorie=composants" className="home-card-link">
             Voir plus
           </Link>
         </section>

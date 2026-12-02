@@ -12,8 +12,8 @@ export function Footer() {
           <div className="footer-brand">
             <span className="brand brand-light">cryptshop</span>
             <p>
-              Manettes, PC assemblés et mobilité électrique. Matériel neuf, facture fournie,
-              livraison en France, Belgique, Suisse et Canada.
+              Périphériques esports, audio, écrans, composants PC et configurations assemblées.
+              Matériel neuf, facture fournie, livraison en France, Belgique, Suisse et Canada.
             </p>
             <div className="pay-chips" aria-label="Moyens de paiement acceptés">
               <span>BTC</span>
@@ -24,9 +24,11 @@ export function Footer() {
 
           <div className="footer-col">
             <h4>Boutique</h4>
-            <Link href="/boutique?categorie=manettes">Manettes</Link>
+            <Link href="/boutique?categorie=souris">Souris &amp; claviers</Link>
+            <Link href="/boutique?categorie=audio">Casques &amp; audio</Link>
+            <Link href="/boutique?categorie=ecrans">Écrans</Link>
+            <Link href="/boutique?categorie=composants">Composants PC</Link>
             <Link href="/boutique?categorie=pc">PC assemblés</Link>
-            <Link href="/boutique?categorie=scooters">Trottinettes</Link>
             <Link href="/boutique">Tout le catalogue</Link>
           </div>
 

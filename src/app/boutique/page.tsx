@@ -6,7 +6,7 @@ import { products } from "@/lib/products";
 export const metadata: Metadata = {
   title: "Boutique",
   description:
-    "Manettes PS5, Xbox et PC, PC assemblés et trottinettes électriques. Matériel neuf, paiement en Bitcoin, Ethereum ou Solana.",
+    "Souris et claviers esports, casques, micros, manettes, écrans, composants PC et PC assemblés. Matériel neuf en stock, paiement en Bitcoin, Ethereum ou Solana.",
   alternates: { canonical: "/boutique" },
 };
 
@@ -28,8 +28,8 @@ export default async function BoutiquePage({
         <p className="eyebrow">Catalogue</p>
         <h1>Boutique</h1>
         <p>
-          Manettes officielles, PC assemblés à la commande et trottinettes. Stock en Belgique,
-          expédition vers la France, la Suisse et le Canada.
+          Périphériques esports, audio, écrans, composants PC, manettes et configurations assemblées.
+          Stock en Belgique, expédition vers la France, la Suisse et le Canada.
         </p>
       </header>
 
