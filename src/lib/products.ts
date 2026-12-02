@@ -8,7 +8,7 @@ export const products: Product[] = [
     brand: "Logitech G",
     category: "souris",
     platform: "PC · Mac · Sans fil",
-    price: 159,
+    price: 129,
     stock: 9,
     featured: true,
     tagline: "60 g, capteur HERO 2 32 000 DPI et switches opto-mécaniques Lightforce.",
@@ -29,7 +29,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "souris",
     platform: "PC · Sans fil 8 000 Hz",
-    price: 169,
+    price: 139,
     stock: 7,
     featured: true,
     tagline: "54 g ultra-légère, capteur Focus Pro 35K et dongle HyperPolling 8 000 Hz inclus.",
@@ -50,7 +50,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "souris",
     platform: "PC · Ergonomique sans fil",
-    price: 139,
+    price: 114,
     stock: 8,
     tagline: "63 g ergonomique, capteur Focus Pro 30K et switches optiques Gen-3.",
     description:
@@ -70,7 +70,7 @@ export const products: Product[] = [
     brand: "Pulsar",
     category: "souris",
     platform: "PC · Sans fil",
-    price: 109.9,
+    price: 90.9,
     stock: 6,
     tagline: "53 g, capteur PAW3395 26 000 DPI et switches optiques.",
     description:
@@ -90,7 +90,7 @@ export const products: Product[] = [
     brand: "Lamzu",
     category: "souris",
     platform: "PC · Sans fil 4K ready",
-    price: 104.9,
+    price: 86.9,
     stock: 7,
     tagline: "55 g, capteur PAW3395 et MCU Nordic 52840 compatible 4 000 Hz.",
     description:
@@ -110,7 +110,7 @@ export const products: Product[] = [
     brand: "Finalmouse",
     category: "souris",
     platform: "PC · Fibre de carbone",
-    price: 189,
+    price: 154,
     stock: 3,
     tagline: "Châssis composite en fibre de carbone, environ 31 g et polling 8 000 Hz.",
     description:
@@ -130,7 +130,7 @@ export const products: Product[] = [
     brand: "Endgame Gear",
     category: "souris",
     platform: "PC · Sans fil",
-    price: 89.9,
+    price: 73.9,
     stock: 10,
     tagline: "58,5 g, format compact, switches optiques Kailh GO remplaçables.",
     description:
@@ -150,7 +150,7 @@ export const products: Product[] = [
     brand: "BenQ Zowie",
     category: "souris",
     platform: "PC · Récepteur amélioré",
-    price: 129,
+    price: 104,
     stock: 6,
     tagline: "Forme ergonomique iconique sans fil avec station récepteur dédiée.",
     description:
@@ -172,7 +172,7 @@ export const products: Product[] = [
     brand: "Wooting",
     category: "claviers",
     platform: "PC · Mac · Linux",
-    price: 199,
+    price: 164,
     stock: 8,
     featured: true,
     tagline: "Clavier 60 % analogique à effet Hall, Rapid Trigger et switches Lekker L60.",
@@ -193,7 +193,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "claviers",
     platform: "PC · Filaire USB-C",
-    price: 189,
+    price: 154,
     stock: 6,
     tagline: "Format 60 %, switches optiques analogiques Gen-2 et mode Rapid Trigger.",
     description:
@@ -213,7 +213,7 @@ export const products: Product[] = [
     brand: "SteelSeries",
     category: "claviers",
     platform: "PC · Mac · Filaire",
-    price: 199,
+    price: 164,
     stock: 7,
     tagline: "Tenkeyless, switches OmniPoint 2.0 réglables et écran OLED intégré.",
     description:
@@ -233,7 +233,7 @@ export const products: Product[] = [
     brand: "Logitech G",
     category: "claviers",
     platform: "PC · Sans fil LIGHTSPEED",
-    price: 189,
+    price: 154,
     stock: 5,
     tagline: "TKL sans fil faible latence, touches PBT et étui de transport rigide.",
     description:
@@ -253,7 +253,7 @@ export const products: Product[] = [
     brand: "Keychron",
     category: "claviers",
     platform: "Mac · Windows · Linux",
-    price: 209,
+    price: 169,
     stock: 5,
     tagline: "75 % tout aluminium CNC, montage gasket, QMK/VIA et Bluetooth.",
     description:
@@ -273,7 +273,7 @@ export const products: Product[] = [
     brand: "Akko",
     category: "claviers",
     platform: "PC · Mac · Tri-mode",
-    price: 99.9,
+    price: 81.9,
     stock: 11,
     tagline: "75 % gasket mount, tri-mode sans fil, hot-swap et rétroéclairage RGB.",
     description:
@@ -295,7 +295,7 @@ export const products: Product[] = [
     brand: "HyperX",
     category: "audio",
     platform: "PC · PS5 · Switch",
-    price: 149.9,
+    price: 124,
     stock: 9,
     tagline: "Jusqu'à 120 h d'autonomie, transducteurs 53 mm et confort mémoire de forme.",
     description:
@@ -315,7 +315,7 @@ export const products: Product[] = [
     brand: "Logitech G",
     category: "audio",
     platform: "PC · PS5 · Switch",
-    price: 229,
+    price: 189,
     stock: 6,
     featured: true,
     tagline: "Transducteurs graphène 50 mm, triple connectivité et coussinets velours/similicuir.",
@@ -336,7 +336,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "audio",
     platform: "PC · PS5 · Sans fil",
-    price: 199,
+    price: 164,
     stock: 7,
     tagline: "Micro large bande HyperClear, transducteurs TriForce Titanium 50 mm.",
     description:
@@ -356,7 +356,7 @@ export const products: Product[] = [
     brand: "SteelSeries",
     category: "audio",
     platform: "PC · PS5 · Switch",
-    price: 329,
+    price: 269,
     stock: 4,
     tagline: "Réduction de bruit active, double batterie échangeable à chaud et DAC sans fil.",
     description:
@@ -376,7 +376,7 @@ export const products: Product[] = [
     brand: "Beyerdynamic",
     category: "audio",
     platform: "Studio · PC · DAC/Ampli",
-    price: 149,
+    price: 119,
     stock: 8,
     tagline: "Casque de studio ouvert 250 Ohms, spatialisation large et velours ultra-doux.",
     description:
@@ -396,7 +396,7 @@ export const products: Product[] = [
     brand: "Sennheiser",
     category: "audio",
     platform: "Audiophile · PC · Console",
-    price: 169,
+    price: 139,
     stock: 6,
     tagline: "Son analytique neutre, architecture ouverte 120 Ohms facile à alimenter.",
     description:
@@ -416,7 +416,7 @@ export const products: Product[] = [
     brand: "Audio-Technica",
     category: "audio",
     platform: "Studio · PC · Mobile",
-    price: 149,
+    price: 119,
     stock: 10,
     tagline: "Casque fermé de monitoring, basses précises et oreillettes pivotantes à 90°.",
     description:
@@ -436,7 +436,7 @@ export const products: Product[] = [
     brand: "Sony",
     category: "audio",
     platform: "Bluetooth · PC · Mobile",
-    price: 319,
+    price: 259,
     stock: 5,
     tagline: "Réduction de bruit active de référence, multipoint Bluetooth et 30 h d'autonomie.",
     description:
@@ -458,7 +458,7 @@ export const products: Product[] = [
     brand: "HyperX",
     category: "streaming",
     platform: "PC · PS5 · Mac",
-    price: 139.9,
+    price: 114,
     stock: 9,
     tagline: "Micro USB à condensateur RGB avec suspension anti-choc et capteur mute tactile.",
     description:
@@ -478,7 +478,7 @@ export const products: Product[] = [
     brand: "Shure",
     category: "streaming",
     platform: "XLR · Studio & Broadcast",
-    price: 389,
+    price: 319,
     stock: 5,
     featured: true,
     tagline: "Microphone dynamique cardioïde légendaire pour voix, radio et streaming pro.",
@@ -499,7 +499,7 @@ export const products: Product[] = [
     brand: "Shure",
     category: "streaming",
     platform: "USB-C · XLR · PC & Mac",
-    price: 299,
+    price: 244,
     stock: 6,
     tagline: "Micro hybride USB-C / XLR avec panneau LED tactile et DSP anti-bruit intégré.",
     description:
@@ -519,7 +519,7 @@ export const products: Product[] = [
     brand: "Rode",
     category: "streaming",
     platform: "XLR · USB-C · PC/Mac/Mobile",
-    price: 219,
+    price: 179,
     stock: 7,
     tagline: "Micro dynamique broadcast double sortie XLR et USB-C avec préampli Revolution.",
     description:
@@ -539,7 +539,7 @@ export const products: Product[] = [
     brand: "Elgato",
     category: "streaming",
     platform: "PC · Mac · USB-C",
-    price: 149.9,
+    price: 124,
     stock: 8,
     tagline: "Micro USB 96 kHz avec technologie anti-saturation Clipguard et table Wave Link.",
     description:
@@ -559,7 +559,7 @@ export const products: Product[] = [
     brand: "Elgato",
     category: "streaming",
     platform: "Windows · macOS",
-    price: 159.9,
+    price: 129,
     stock: 10,
     featured: true,
     tagline: "15 touches LCD personnalisables pour piloter OBS, audio, macros et scènes.",
@@ -580,7 +580,7 @@ export const products: Product[] = [
     brand: "Elgato",
     category: "streaming",
     platform: "PS5 · Xbox · Switch · PC",
-    price: 189.9,
+    price: 154,
     stock: 6,
     tagline: "Boîtier de capture externe 4K60 HDR10 pass-through avec VRR et latence ultra-faible.",
     description:
@@ -602,7 +602,7 @@ export const products: Product[] = [
     brand: "Sony",
     category: "manettes",
     platform: "PlayStation 5 · PC",
-    price: 74.9,
+    price: 61.9,
     stock: 12,
     tagline: "La manette officielle PS5, neuve sous blister.",
     description:
@@ -622,7 +622,7 @@ export const products: Product[] = [
     brand: "Sony",
     category: "manettes",
     platform: "PlayStation 5 · PC",
-    price: 219.9,
+    price: 179,
     stock: 4,
     tagline: "La manette PS5 compétition, entièrement réglable.",
     description:
@@ -642,7 +642,7 @@ export const products: Product[] = [
     brand: "Xbox",
     category: "manettes",
     platform: "Xbox Series X|S · Xbox One · PC",
-    price: 169.9,
+    price: 139,
     stock: 6,
     tagline: "Sticks à tension réglable, 4 palettes métal et batterie jusqu'à 40 h.",
     description:
@@ -662,7 +662,7 @@ export const products: Product[] = [
     brand: "SCUF",
     category: "manettes",
     platform: "PlayStation 5 · PC",
-    price: 239.9,
+    price: 194,
     stock: 4,
     tagline: "4 palettes arrière intégrées, grip haute performance et profils embarqués.",
     description:
@@ -682,7 +682,7 @@ export const products: Product[] = [
     brand: "GameSir",
     category: "manettes",
     platform: "Xbox Series X|S · Xbox One · PC",
-    price: 49.9,
+    price: 40.9,
     stock: 15,
     tagline: "Licence officielle Xbox, sticks et gâchettes à effet Hall anti-drift.",
     description:
@@ -702,7 +702,7 @@ export const products: Product[] = [
     brand: "GameSir",
     category: "manettes",
     platform: "Xbox Series X|S · PC",
-    price: 44.9,
+    price: 36.9,
     stock: 14,
     tagline: "Manette filaire Xbox et PC, sticks Hall et boutons micro-switch.",
     description:
@@ -722,7 +722,7 @@ export const products: Product[] = [
     brand: "SCUF",
     category: "manettes",
     platform: "Xbox Series X|S · Xbox One · PC",
-    price: 219.9,
+    price: 179,
     stock: 6,
     tagline: "Manette pro Xbox avec paddles et sticks interchangeables.",
     description:
@@ -742,7 +742,7 @@ export const products: Product[] = [
     brand: "Sony",
     category: "manettes",
     platform: "PlayStation 4 · PC",
-    price: 64.9,
+    price: 53.9,
     stock: 8,
     tagline: "La manette officielle PS4, neuve et scellée.",
     description:
@@ -762,7 +762,7 @@ export const products: Product[] = [
     brand: "GameSir",
     category: "manettes",
     platform: "PC · Xbox Series X|S",
-    price: 79.9,
+    price: 65.9,
     stock: 10,
     tagline: "Manette filaire 8 000 Hz, sticks TMR et gâchettes Hall.",
     description:
@@ -785,7 +785,7 @@ export const products: Product[] = [
     brand: "ASUS ROG",
     category: "ecrans",
     platform: "27\" QHD · OLED 240 Hz",
-    price: 799,
+    price: 654,
     stock: 4,
     featured: true,
     tagline: "Dalle OLED 27\" 1440p 240 Hz, temps de réponse 0,03 ms et traitement antireflet.",
@@ -806,7 +806,7 @@ export const products: Product[] = [
     brand: "BenQ Zowie",
     category: "ecrans",
     platform: "24,5\" FHD · TN 360 Hz",
-    price: 599,
+    price: 489,
     stock: 5,
     tagline: "360 Hz natif avec technologie DyAc+ pour une netteté absolue en FPS.",
     description:
@@ -826,7 +826,7 @@ export const products: Product[] = [
     brand: "Alienware",
     category: "ecrans",
     platform: "27\" QHD · QD-OLED 360 Hz",
-    price: 849,
+    price: 694,
     stock: 3,
     tagline: "QD-OLED 27\" 1440p à 360 Hz, 0,03 ms et certification DisplayHDR True Black 400.",
     description:
@@ -846,7 +846,7 @@ export const products: Product[] = [
     brand: "Samsung",
     category: "ecrans",
     platform: "27\" QHD · 240 Hz",
-    price: 549,
+    price: 449,
     stock: 5,
     tagline: "QLED QHD 240 Hz, courbure 1000R et temps de réponse 1 ms.",
     description:
@@ -868,7 +868,7 @@ export const products: Product[] = [
     brand: "NVIDIA",
     category: "composants",
     platform: "PCIe 4.0 · 12 Go GDDR6X",
-    price: 629,
+    price: 514,
     stock: 5,
     featured: true,
     tagline: "12 Go GDDR6X, DLSS 3.5 avec Frame Generation, idéale pour le jeu en 1440p.",
@@ -889,7 +889,7 @@ export const products: Product[] = [
     brand: "NVIDIA",
     category: "composants",
     platform: "PCIe 4.0 · 8 Go GDDR6",
-    price: 319,
+    price: 259,
     stock: 8,
     tagline: "8 Go GDDR6, DLSS 3 et consommation contenue de 115 W pour le 1080p.",
     description:
@@ -909,7 +909,7 @@ export const products: Product[] = [
     brand: "AMD",
     category: "composants",
     platform: "Socket AM5 · 8 cœurs",
-    price: 399,
+    price: 324,
     stock: 7,
     featured: true,
     tagline: "8 cœurs / 16 threads avec 96 Mo de cache L3 3D V-Cache pour le gaming.",
@@ -930,7 +930,7 @@ export const products: Product[] = [
     brand: "Intel",
     category: "composants",
     platform: "Socket LGA 1700 · 10 cœurs",
-    price: 189,
+    price: 154,
     stock: 9,
     tagline: "10 cœurs (6P + 4E) / 16 threads jusqu'à 4,6 GHz pour configurations polyvalentes.",
     description:
@@ -950,7 +950,7 @@ export const products: Product[] = [
     brand: "Samsung",
     category: "composants",
     platform: "M.2 NVMe PCIe 4.0",
-    price: 169.9,
+    price: 139,
     stock: 10,
     tagline: "SSD NVMe PCIe 4.0 jusqu'à 7 450 Mo/s en lecture, endurance 1 200 ToW.",
     description:
@@ -970,7 +970,7 @@ export const products: Product[] = [
     brand: "Western Digital",
     category: "composants",
     platform: "M.2 NVMe PCIe 4.0",
-    price: 89.9,
+    price: 73.9,
     stock: 12,
     tagline: "SSD gaming PCIe 4.0 jusqu'à 7 300 Mo/s et mode Jeu 2.0.",
     description:
@@ -990,7 +990,7 @@ export const products: Product[] = [
     brand: "Kingston",
     category: "composants",
     platform: "DDR5 · 2 × 16 Go",
-    price: 114.9,
+    price: 94.9,
     stock: 10,
     tagline: "Kit 32 Go (2 × 16 Go) DDR5 6000 MT/s CL30 compatible Intel XMP & AMD EXPO.",
     description:
@@ -1010,7 +1010,7 @@ export const products: Product[] = [
     brand: "Corsair",
     category: "composants",
     platform: "DDR5 · 2 × 16 Go RGB",
-    price: 124.9,
+    price: 99,
     stock: 9,
     tagline: "32 Go DDR5 6000 MHz CL30 avec barre lumineuse RGB 10 zones iCUE.",
     description:
@@ -1032,7 +1032,7 @@ export const products: Product[] = [
     brand: "Cryptshop",
     category: "pc",
     platform: "PC gamer · 1440p",
-    price: 1849,
+    price: 1514,
     stock: 3,
     featured: true,
     tagline: "Ryzen 5 7500X3D · Radeon RX 9070 XT 16 Go · 32 Go DDR5",
@@ -1065,7 +1065,7 @@ export const products: Product[] = [
     brand: "Cryptshop",
     category: "pc",
     platform: "PC gamer · 1440p",
-    price: 1799,
+    price: 1474,
     stock: 3,
     tagline: "Ryzen 7 7800X3D · GeForce RTX 5070 12 Go · 32 Go DDR5 · 2 To",
     description:
@@ -1099,7 +1099,7 @@ export const products: Product[] = [
     brand: "Artisan",
     category: "accessoires",
     platform: "Tapis esports · 490 × 420 mm",
-    price: 64.9,
+    price: 53.9,
     stock: 10,
     featured: true,
     tagline: "Tapis japonais contrôle équilibré (Soft XL, 490 × 420 × 4 mm), bords cousus bas.",
@@ -1120,7 +1120,7 @@ export const products: Product[] = [
     brand: "Secretlab",
     category: "accessoires",
     platform: "Fauteuil ergonomique · Taille R",
-    price: 549,
+    price: 449,
     stock: 4,
     tagline: "Support lombaire L-ADAPT 4 directions, appuie-tête magnétique et accoudoirs 4D.",
     description:
@@ -1140,7 +1140,7 @@ export const products: Product[] = [
     brand: "Anker",
     category: "accessoires",
     platform: "USB-C PD 3.1 · 140 W · 24 000 mAh",
-    price: 119.9,
+    price: 98.9,
     stock: 9,
     tagline: "Batterie externe 24 000 mAh 140 W bidirectionnelle avec écran numérique.",
     description:
@@ -1160,7 +1160,7 @@ export const products: Product[] = [
     brand: "Ugreen",
     category: "accessoires",
     platform: "Chargeur GaN · 4 ports USB-C/A",
-    price: 59.9,
+    price: 49.9,
     stock: 14,
     tagline: "Chargeur secteur GaN compact 100 W avec 3 ports USB-C et 1 port USB-A.",
     description:
@@ -1182,7 +1182,7 @@ export const products: Product[] = [
     brand: "KuKirin",
     category: "scooters",
     platform: "Trottinette électrique",
-    price: 679,
+    price: 554,
     stock: 3,
     tagline: "Trottinette 1 000 W, jusqu'à 80 km d'autonomie.",
     description:
@@ -1271,7 +1271,7 @@ export const products: Product[] = [
     brand: "Logitech G",
     category: "souris",
     platform: "PC · Sans fil LIGHTSPEED",
-    price: 149,
+    price: 119,
     stock: 7,
     tagline: "13 boutons programmables, switches Lightforce et molette débrayable.",
     description:
@@ -1291,7 +1291,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "souris",
     platform: "PC · Sans fil HyperSpeed",
-    price: 159,
+    price: 129,
     stock: 6,
     tagline: "Molette HyperScroll Tilt, capteur Focus Pro 30K et 11 boutons programmables.",
     description:
@@ -1311,7 +1311,7 @@ export const products: Product[] = [
     brand: "Corsair",
     category: "souris",
     platform: "PC · Sans fil Slipstream",
-    price: 149,
+    price: 119,
     stock: 5,
     tagline: "15 boutons programmables avec grappe latérale pour MMO et MOBA.",
     description:
@@ -1330,7 +1330,7 @@ export const products: Product[] = [
     brand: "SteelSeries",
     category: "souris",
     platform: "PC · Mac · Sans fil",
-    price: 89.9,
+    price: 73.9,
     stock: 9,
     tagline: "Coque ajourée 68 g protégée IP54 AquaBarrier et double sans fil.",
     description:
@@ -1350,7 +1350,7 @@ export const products: Product[] = [
     brand: "Glorious",
     category: "souris",
     platform: "PC · Sans fil",
-    price: 99.9,
+    price: 81.9,
     stock: 8,
     tagline: "68 g symétrique, capteur BAMF 2.0 26 000 DPI et double connectivité.",
     description:
@@ -1369,7 +1369,7 @@ export const products: Product[] = [
     brand: "Ninjutso",
     category: "souris",
     platform: "PC · Sans fil 8K ready",
-    price: 109.9,
+    price: 90.9,
     stock: 6,
     tagline: "39 g sans trous, capteur PAW3395 et switches optiques Omron.",
     description:
@@ -1388,7 +1388,7 @@ export const products: Product[] = [
     brand: "Vaxee",
     category: "souris",
     platform: "PC · Sans fil 4K",
-    price: 139,
+    price: 114,
     stock: 5,
     tagline: "Souris esports sans logiciel avec dongle compétitif et capteur PAW3395.",
     description:
@@ -1407,7 +1407,7 @@ export const products: Product[] = [
     brand: "BenQ Zowie",
     category: "souris",
     platform: "PC · Récepteur amélioré",
-    price: 139,
+    price: 114,
     stock: 6,
     tagline: "60 g optimisée claw grip avec courbure latérale inward et dock 2,4 GHz.",
     description:
@@ -1426,7 +1426,7 @@ export const products: Product[] = [
     brand: "G-Wolves",
     category: "souris",
     platform: "PC · Sans fil 4 000 Hz",
-    price: 149,
+    price: 119,
     stock: 4,
     tagline: "Format compact 49 g avec taux d'interrogation natif 4 000 Hz.",
     description:
@@ -1445,7 +1445,7 @@ export const products: Product[] = [
     brand: "Darmoshark",
     category: "souris",
     platform: "PC · Sans fil 4K ready",
-    price: 64.9,
+    price: 53.9,
     stock: 10,
     tagline: "54 g, capteur PAW3395 et MCU Nordic 52840 à prix contenu.",
     description:
@@ -1466,7 +1466,7 @@ export const products: Product[] = [
     brand: "Keychron",
     category: "claviers",
     platform: "Mac · Windows · Linux",
-    price: 119,
+    price: 97.9,
     stock: 8,
     tagline: "75 % compact sans fil QMK/VIA, touches PBT et PCB hot-swappable.",
     description:
@@ -1485,7 +1485,7 @@ export const products: Product[] = [
     brand: "NuPhy",
     category: "claviers",
     platform: "Mac · Windows · Tri-mode",
-    price: 139,
+    price: 114,
     stock: 7,
     tagline: "Low-profile 75 % 1 000 Hz en 2,4 GHz avec firmware QMK/VIA.",
     description:
@@ -1504,7 +1504,7 @@ export const products: Product[] = [
     brand: "MonsGeek",
     category: "claviers",
     platform: "PC · Mac · Tri-mode",
-    price: 149,
+    price: 119,
     stock: 6,
     tagline: "Châssis aluminium CNC 75 % gasket mount avec molette et tri-mode.",
     description:
@@ -1523,7 +1523,7 @@ export const products: Product[] = [
     brand: "Epomaker",
     category: "claviers",
     platform: "PC · Mac · Tri-mode",
-    price: 89.9,
+    price: 73.9,
     stock: 10,
     tagline: "75 % hot-swap avec molette, touches PBT MDA et tri-mode sans fil.",
     description:
@@ -1542,7 +1542,7 @@ export const products: Product[] = [
     brand: "DrunkDeer",
     category: "claviers",
     platform: "PC · Mac · Filaire",
-    price: 129,
+    price: 104,
     stock: 7,
     tagline: "Clavier magnétique 75 % avec Rapid Trigger et activation 0,2 – 3,8 mm.",
     description:
@@ -1561,7 +1561,7 @@ export const products: Product[] = [
     brand: "Corsair",
     category: "claviers",
     platform: "PC · Mac · 8 000 Hz",
-    price: 219,
+    price: 179,
     stock: 5,
     tagline: "Switches magnétiques MGX réglables, châssis aluminium et AXON 8 000 Hz.",
     description:
@@ -1580,7 +1580,7 @@ export const products: Product[] = [
     brand: "ASUS ROG",
     category: "claviers",
     platform: "PC · Mac · Tri-mode",
-    price: 249,
+    price: 204,
     stock: 4,
     tagline: "75 % custom avec écran OLED, montage gasket silicone et kit de lubrification.",
     description:
@@ -1599,7 +1599,7 @@ export const products: Product[] = [
     brand: "Ducky",
     category: "claviers",
     platform: "PC · Filaire USB-C",
-    price: 119,
+    price: 97.9,
     stock: 8,
     tagline: "60 % QUACK Mechanics, touches PBT double-shot et PCB hot-swap Kailh.",
     description:
@@ -1618,7 +1618,7 @@ export const products: Product[] = [
     brand: "HyperX",
     category: "claviers",
     platform: "PC · Console · USB-C",
-    price: 99.9,
+    price: 81.9,
     stock: 9,
     tagline: "60 % châssis aluminium aéronautique, switches HyperX Red et touches PBT.",
     description:
@@ -1637,7 +1637,7 @@ export const products: Product[] = [
     brand: "SteelSeries",
     category: "claviers",
     platform: "PC · Mac · USB-C",
-    price: 119,
+    price: 97.9,
     stock: 7,
     tagline: "60 % switches optiques OptiPoint réglables (1 mm / 1,5 mm) et hot-swap.",
     description:
@@ -1658,7 +1658,7 @@ export const products: Product[] = [
     brand: "Audeze",
     category: "audio",
     platform: "PC · PS5 / Xbox · Bluetooth",
-    price: 349,
+    price: 284,
     stock: 4,
     tagline: "Transducteurs planar magnétiques 90 mm, 80 h d'autonomie et audio Hi-Res.",
     description:
@@ -1677,7 +1677,7 @@ export const products: Product[] = [
     brand: "Astro",
     category: "audio",
     platform: "PS5 · Xbox Series X|S · PC",
-    price: 379,
+    price: 309,
     stock: 4,
     tagline: "Base HDMI 2.1 PLAYSYNC multi-consoles/PC et transducteurs graphène PRO-G.",
     description:
@@ -1696,7 +1696,7 @@ export const products: Product[] = [
     brand: "Corsair",
     category: "audio",
     platform: "PC · PS5 · Bluetooth",
-    price: 259,
+    price: 209,
     stock: 5,
     tagline: "Audio Hi-Res 24 bits/96 kHz, Dolby Atmos et double sans fil simultané.",
     description:
@@ -1715,7 +1715,7 @@ export const products: Product[] = [
     brand: "EPOS",
     category: "audio",
     platform: "PC · PS5 · Xbox · Switch",
-    price: 149,
+    price: 119,
     stock: 7,
     tagline: "Casque filaire fermé haute isolation avec micro perche magnétique amovible.",
     description:
@@ -1734,7 +1734,7 @@ export const products: Product[] = [
     brand: "Razer",
     category: "audio",
     platform: "PC · PS5 · Sans fil",
-    price: 189,
+    price: 154,
     stock: 6,
     tagline: "Retour haptique HyperSense, THX Spatial Audio et transducteurs TriForce 50 mm.",
     description:
@@ -1753,7 +1753,7 @@ export const products: Product[] = [
     brand: "Logitech G",
     category: "audio",
     platform: "PC · PS5 · Sans fil",
-    price: 129,
+    price: 104,
     stock: 9,
     tagline: "278 g ultra-léger, bandeau suspendu réversible et micro Blue VO!CE.",
     description:
@@ -1772,7 +1772,7 @@ export const products: Product[] = [
     brand: "Sennheiser",
     category: "audio",
     platform: "Audiophile · DAC/Ampli",
-    price: 499,
+    price: 409,
     stock: 3,
     tagline: "Casque audiophile ouvert 300 Ohms avec extension des sous-graves doublée.",
     description:
@@ -1791,7 +1791,7 @@ export const products: Product[] = [
     brand: "Moondrop",
     category: "audio",
     platform: "Intra-auriculaire · Jack 3,5 mm",
-    price: 319,
+    price: 259,
     stock: 5,
     tagline: "IEM hybride 2DD + 4BA à faceplates inox avec séparation instrumentale exceptionnelle.",
     description:
@@ -1810,7 +1810,7 @@ export const products: Product[] = [
     brand: "Truthear",
     category: "audio",
     platform: "Intra-auriculaire · Jack 3,5 mm",
-    price: 59.9,
+    price: 49.9,
     stock: 14,
     tagline: "Double transducteur dynamique accordé par Crinacle avec adaptateur +10 Ohms.",
     description:
@@ -1829,7 +1829,7 @@ export const products: Product[] = [
     brand: "KZ",
     category: "audio",
     platform: "Intra-auriculaire · Jack 3,5 mm",
-    price: 49.9,
+    price: 40.9,
     stock: 15,
     tagline: "IEM hybride 4BA + 1DD avec façade acier inoxydable et câble détachable.",
     description:
@@ -1850,7 +1850,7 @@ export const products: Product[] = [
     brand: "Elgato",
     category: "streaming",
     platform: "XLR · Studio & Streaming",
-    price: 99.9,
+    price: 81.9,
     stock: 8,
     tagline: "Microphone dynamique cardioïde XLR optimisé pour la voix sans préampli requis.",
     description:
@@ -1869,7 +1869,7 @@ export const products: Product[] = [
     brand: "Blue",
     category: "streaming",
     platform: "PC · Mac · USB",
-    price: 159,
+    price: 129,
     stock: 7,
     tagline: "4 capsules à condensateur, vumètre LED haute résolution et effets Blue VO!CE.",
     description:
@@ -1888,7 +1888,7 @@ export const products: Product[] = [
     brand: "Fifine",
     category: "streaming",
     platform: "USB-C · XLR · PC & PS5",
-    price: 59.9,
+    price: 49.9,
     stock: 14,
     tagline: "Micro dynamique double interface USB-C / XLR avec RGB et mute tactile.",
     description:
@@ -1907,7 +1907,7 @@ export const products: Product[] = [
     brand: "Shure",
     category: "streaming",
     platform: "XLR · Podcast & Broadcast",
-    price: 179,
+    price: 144,
     stock: 6,
     tagline: "Version purement XLR du MV7 avec technologie d'isolation vocale Shure.",
     description:
@@ -1926,7 +1926,7 @@ export const products: Product[] = [
     brand: "Rode",
     category: "streaming",
     platform: "USB-C · PC · Mac · Mobile",
-    price: 169,
+    price: 139,
     stock: 6,
     tagline: "Micro USB-C à condensateur avec préampli Revolution et DSP APHEX.",
     description:
@@ -1945,7 +1945,7 @@ export const products: Product[] = [
     brand: "Focusrite",
     category: "streaming",
     platform: "USB-C · PC · Mac",
-    price: 189,
+    price: 154,
     stock: 7,
     tagline: "Interface audio 2 entrées / 2 sorties avec préamplis 69 dB et Auto Gain.",
     description:
@@ -1964,7 +1964,7 @@ export const products: Product[] = [
     brand: "TC-Helicon",
     category: "streaming",
     platform: "PC · USB · XLR",
-    price: 169,
+    price: 139,
     stock: 5,
     tagline: "Table de mixage streaming 4 faders avec préampli Midas et égaliseur.",
     description:
@@ -1985,7 +1985,7 @@ export const products: Product[] = [
     brand: "GameSir",
     category: "manettes",
     platform: "PC · Switch · iOS · Android",
-    price: 79.9,
+    price: 65.9,
     stock: 9,
     tagline: "Sticks Mag-Res TMR, disposition boutons motorisée et 9 boutons remappables.",
     description:
@@ -2004,7 +2004,7 @@ export const products: Product[] = [
     brand: "8BitDo",
     category: "manettes",
     platform: "PC · Android · SteamOS",
-    price: 59.9,
+    price: 49.9,
     stock: 11,
     tagline: "Livrée avec dock de charge assorti, sticks effet Hall et 2 palettes arrière.",
     description:
@@ -2023,7 +2023,7 @@ export const products: Product[] = [
     brand: "Flydigi",
     category: "manettes",
     platform: "PC · Switch · Mobile",
-    price: 79.9,
+    price: 65.9,
     stock: 8,
     tagline: "Anneaux de réglage de tension des sticks, 1 000 Hz et 4 boutons arrière.",
     description:
@@ -2042,7 +2042,7 @@ export const products: Product[] = [
     brand: "GuliKit",
     category: "manettes",
     platform: "Switch · PC · Android · iOS",
-    price: 74.9,
+    price: 61.9,
     stock: 7,
     tagline: "Sticks Hall nouvelle génération, 4 palettes métal et polling 1 000 Hz.",
     description:
@@ -2061,7 +2061,7 @@ export const products: Product[] = [
     brand: "Victrix",
     category: "manettes",
     platform: "PS5 · PS4 · PC",
-    price: 179.9,
+    price: 149,
     stock: 5,
     tagline: "Manette modulaire pro avec module Fightpad 6 boutons et sticks réversibles.",
     description:
@@ -2080,7 +2080,7 @@ export const products: Product[] = [
     brand: "ASUS ROG",
     category: "manettes",
     platform: "PC · Xbox · Tri-mode",
-    price: 149.9,
+    price: 124,
     stock: 6,
     tagline: "Écran OLED intégré, DAC ESS intégré et triple connectivité.",
     description:
@@ -2101,7 +2101,7 @@ export const products: Product[] = [
     brand: "LG",
     category: "ecrans",
     platform: "27\" QHD · OLED 240 Hz",
-    price: 749,
+    price: 614,
     stock: 4,
     tagline: "Dalle OLED 27\" 1440p 240 Hz, 0,03 ms GTG et HDMI 2.1.",
     description:
@@ -2120,7 +2120,7 @@ export const products: Product[] = [
     brand: "Gigabyte",
     category: "ecrans",
     platform: "27\" QHD · IPS 240 Hz",
-    price: 399,
+    price: 324,
     stock: 6,
     tagline: "Dalle SS IPS 27\" 1440p 240 Hz avec switch KVM intégré et USB-C.",
     description:
@@ -2139,7 +2139,7 @@ export const products: Product[] = [
     brand: "MSI",
     category: "ecrans",
     platform: "27\" QHD · QD-OLED 360 Hz",
-    price: 799,
+    price: 654,
     stock: 4,
     tagline: "Dalle QD-OLED 360 Hz 0,03 ms avec MSI OLED Care 2.0 et HDMI 2.1.",
     description:
@@ -2158,7 +2158,7 @@ export const products: Product[] = [
     brand: "Samsung",
     category: "ecrans",
     platform: "49\" DQHD · QD-OLED 240 Hz",
-    price: 1299,
+    price: 1064,
     stock: 2,
     tagline: "Format ultra-large 32:9 49\" Dual QHD (5120 × 1440) QD-OLED 240 Hz.",
     description:
@@ -2179,7 +2179,7 @@ export const products: Product[] = [
     brand: "Crucial",
     category: "composants",
     platform: "M.2 NVMe PCIe 5.0",
-    price: 269,
+    price: 219,
     stock: 6,
     tagline: "SSD NVMe PCIe Gen 5 jusqu'à 12 400 Mo/s en lecture séquentielle.",
     description:
@@ -2198,7 +2198,7 @@ export const products: Product[] = [
     brand: "Corsair",
     category: "composants",
     platform: "M.2 NVMe PCIe 4.0 · PS5 & PC",
-    price: 94.9,
+    price: 77.9,
     stock: 10,
     tagline: "SSD PCIe 4.0 avec dissipateur aluminium profil bas compatible PS5.",
     description:
@@ -2219,7 +2219,7 @@ export const products: Product[] = [
     brand: "Lethal Gaming Gear",
     category: "accessoires",
     platform: "Tapis esports · 490 × 420 mm",
-    price: 54.9,
+    price: 45.9,
     stock: 10,
     tagline: "Surface contrôle fluide, base Poron japonaise Soft et bords cousus bas.",
     description:
